@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1688f8">
+<title>BD Call</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f8ff;color:#172b4d}
+header{background:#1688f8;color:white;padding:17px 18px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:24px;font-weight:bold}
+.profile{width:40px;height:40px;border-radius:50%;background:white;color:#1688f8;display:grid;place-items:center;font-size:22px}
+.tabs{display:flex;background:white;padding:15px;gap:28px;border-bottom:1px solid #e5eaf2}
+.tabs span{font-weight:bold;color:#8b98aa}
+.tabs .active{color:#1688f8;border-bottom:3px solid #1688f8;padding-bottom:7px}
+.section{padding:18px}
+.heading{font-size:18px;font-weight:bold;margin-bottom:15px}
+.online-list{display:flex;gap:17px;overflow-x:auto;padding-bottom:10px}
+.person{text-align:center;min-width:65px;font-size:12px}
+.avatar{width:55px;height:55px;border-radius:50%;background:#dcecff;display:grid;place-items:center;font-size:25px;margin:auto auto 7px;position:relative}
+.online{width:12px;height:12px;background:#21c777;border:2px solid white;border-radius:50%;position:absolute;bottom:0;right:0}
+.card{background:white;border-radius:15px;padding:14px;margin-bottom:12px;display:flex;align-items:center;gap:12px;box-shadow:0 3px 12px #dce8f5}
+.card .avatar{margin:0;flex-shrink:0}
+.info{flex:1}
+.info b{font-size:15px}
+.info p{font-size:12px;color:#8290a4;margin-top:5px}
+.call{border:0;background:#e8f3ff;color:#1688f8;border-radius:50%;width:39px;height:39px;font-size:18px}
+.actions{display:flex;gap:12px;margin:5px 0 22px}
+.action{flex:1;border:0;border-radius:13px;padding:17px 5px;background:#1688f8;color:white;font-size:14px;font-weight:bold}
+.action.video{background:#e8f3ff;color:#1688f8}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px 5px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -3px 15px #dce8f5}
+.nav{text-align:center;color:#8492a6;font-size:12px;cursor:pointer}
+.nav strong{display:block;font-size:21px;margin-bottom:4px}
+.nav.active{color:#1688f8}
+main{padding-bottom:85px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">📞 BD Call</div>
+ <div class="profile">👤</div>
+</header>
+
+<div class="tabs">
+ <span class="active">Chats</span>
+ <span>Contacts</span>
+ <span>Calls</span>
+</div>
+
+<main>
+<section class="section">
+ <div class="heading">Online Friends</div>
+ <div class="online-list">
+  <div class="person"><div class="avatar">👨<i class="online"></i></div>You</div>
+  <div class="person"><div class="avatar">👩<i class="online"></i></div>Friend 1</div>
+  <div class="person"><div class="avatar">🧑<i class="online"></i></div>Friend 2</div>
+  <div class="person"><div class="avatar">👨‍🦱<i class="online"></i></div>Friend 3</div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="heading">Quick Call</div>
+ <div class="actions">
+  <button class="action" onclick="alert('Voice calling will be available after setup')">📞 Audio Call</button>
+  <button class="action video" onclick="alert('Video calling will be available after setup')">📹 Video Call</button>
+ </div>
+ <div class="heading">Recent Chats</div>
+
+ <div class="card">
+  <div class="avatar">👨</div>
+  <div class="info"><b>Friend 1</b><p>Hello! How are you?</p></div>
+  <button class="call" onclick="alert('Chat feature coming soon')">💬</button>
+ </div>
+
+ <div class="card">
+  <div class="avatar">👩</div>
+  <div class="info"><b>Friend 2</b><p>Hi there!</p></div>
+  <button class="call" onclick="alert('Chat feature coming soon')">💬</button>
+ </div>
+
+ <div class="card">
+  <div class="avatar">🧑</div>
+  <div class="info"><b>Friend 3</b><p>How are you?</p></div>
+  <button class="call" onclick="alert('Chat feature coming soon')">💬</button>
+ </div>
+</section>
+</main>
+
+<div class="bottom">
+ <div class="nav active"><strong>⌂</strong>Home</div>
+ <div class="nav" onclick="alert('Contacts feature coming soon')"><strong>♙</strong>Contacts</div>
+ <div class="nav" onclick="alert('Calls feature coming soon')"><strong>☎</strong>Calls</div>
+ <div class="nav" onclick="alert('Profile feature coming soon')"><strong>◉</strong>Profile</div>
+</div>
+</body>
+</html>
